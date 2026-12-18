@@ -31,7 +31,7 @@
   "bbMarketplace": {
     "category": "security",
     "screenshots": [
-      "screenshots/blind-vault.jpg"
+      "./screenshots/blind-vault.jpg"
     ]
   },
   "dependencies": {
